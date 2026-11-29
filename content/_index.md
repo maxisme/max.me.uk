@@ -132,6 +132,11 @@ devicon = "devicon-grpc-plain"
 languages_or_tool = "gRPC"
 template = "tools"
 [[projects]]
+ico_url = "/images/projects/contour.svg"
+name = "Contour"
+tldr = "Maps how data moves through your system, from a button on your screen to a column in your warehouse."
+url = "https://contourflow.dev"
+[[projects]]
 ico_url = "/images/projects/typemeit.svg"
 name = "type me it"
 tldr = "Push-to-talk dictation for the Mac. Hold fn, speak, and it types where the cursor is."
