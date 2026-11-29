@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="#1e9e5c" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Vendored from https://contourflow.dev/favicon.svg. The upstream
+       dark-mode rule is dropped: this page has no dark mode. -->
+  <path d="M6 39C12 39 15 13 24 13C32 13 33 29 39 29C43 29 44 23 48 23C55 23 59 32 59 40C59 47 54 51 48 51L20 51"/>
+</svg>
