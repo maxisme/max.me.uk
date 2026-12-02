@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-11-27T09:00:07.747Z",
-  "total": 2175,
+  "updated_at": "2026-12-02T09:00:14.444Z",
+  "total": 2176,
   "tracks": [
+    {
+      "added_at": "2026-12-01T09:28:30Z",
+      "id": "0ILb6D3mHmpzw5uJGARuat",
+      "uri": "spotify:track:0ILb6D3mHmpzw5uJGARuat",
+      "name": "Filhos De Gandhi",
+      "url": "https://open.spotify.com/track/0ILb6D3mHmpzw5uJGARuat",
+      "artists": [
+        "Gilberto Gil",
+        "Jorge Ben Jor"
+      ],
+      "album": "Gil E Jorge",
+      "image": "https://i.scdn.co/image/ab67616d0000485197b177a0db8dfb17361181c0",
+      "duration_ms": 778080
+    },
     {
       "added_at": "2026-11-25T20:28:22Z",
       "id": "2IWpuw7dfOsv4wrDqxmg4U",
