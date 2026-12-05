@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-02T09:00:14.444Z",
-  "total": 2176,
+  "updated_at": "2026-12-05T09:00:48.763Z",
+  "total": 2177,
   "tracks": [
+    {
+      "added_at": "2026-12-04T16:49:02Z",
+      "id": "1R4sREhmgAwj5uqTde3vwy",
+      "uri": "spotify:track:1R4sREhmgAwj5uqTde3vwy",
+      "name": "How Does the Horse Go Home?",
+      "url": "https://open.spotify.com/track/1R4sREhmgAwj5uqTde3vwy",
+      "artists": [
+        "Haley Heynderickx",
+        "Max García Conover"
+      ],
+      "album": "Among Horses III (Fifth Anniversary Edition)",
+      "image": "https://i.scdn.co/image/ab67616d00004851fd0cfbd5acadb062e8a72f1b",
+      "duration_ms": 176977
+    },
     {
       "added_at": "2026-12-01T09:28:30Z",
       "id": "0ILb6D3mHmpzw5uJGARuat",
