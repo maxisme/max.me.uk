@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-27T11:00:18.139Z",
-  "total": 2178,
+  "updated_at": "2027-01-01T09:00:37.635Z",
+  "total": 2179,
   "tracks": [
+    {
+      "added_at": "2026-12-31T21:20:14Z",
+      "id": "3Yl70vltaLvnOBoKc0YDHz",
+      "uri": "spotify:track:3Yl70vltaLvnOBoKc0YDHz",
+      "name": "Forever Dolphin Love - Erol Alkan's Extended Rework Version 2",
+      "url": "https://open.spotify.com/track/3Yl70vltaLvnOBoKc0YDHz",
+      "artists": [
+        "Connan Mockasin",
+        "Erol Alkan"
+      ],
+      "album": "Forever Dolphin Love (Erol Alkan's Extended Rework Version 2)",
+      "image": "https://i.scdn.co/image/ab67616d00004851295a8567e68ddfac38c419ea",
+      "duration_ms": 608833
+    },
     {
       "added_at": "2026-12-22T10:58:29Z",
       "id": "1tLg4ZwpX9RYhgMlAXpe9R",
